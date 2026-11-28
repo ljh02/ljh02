@@ -28,11 +28,11 @@
 - 지역사회 문제해결형 빅데이터·AI 활용 공모전 장려상 (2025.02)
 
 ## Research
-### Papers
+### 1. Papers
 - 한국ITS학회 · 고속도로 교통상태별 사고 발생위험 및 사고심각도 영향요인 분석 (2026)
 - 한국안전문화학회 · 공공자전거 연계통행의 경로 선택 기준에 따른 보행 부담 및 이동시간 분석 (2026)
 
-### Conference Presentations
+### 2. Conference Presentations
 - 한국ITS학회 · 다익스트라 알고리즘을 활용한 철도역 주변 상권의 이동수단별 최단 경로 탐색 (2026.11)
 - ITS World Congress 2026 · Understanding Freeway Crash Patterns under Different Traffic Conditions (2026.10)
 - APTE 2026 · The effects of traffic states on crash occurrence along freeways (2026.07)
