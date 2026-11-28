@@ -1,10 +1,9 @@
 
 <div align="center">
 
-### AI Backend · Fullstack Developer
+### Data Analysis · Data scientist
 
-**AI를 실제 서비스에 연결하고, 성능·운영까지 개선하는 개발자**
-**AI를 실제 서비스에 적용하고, 성능과 운영 품질까지 개선하는 개발자**
+**다양한 데이터를 분석하고, 문제 해결로 연결하는 데이터 분석가**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://yangjihun.com)
 [![Blog](https://img.shields.io/badge/Blog-20C997?style=for-the-badge&logo=blog&logoColor=white)](https://yangjihun.github.io/study-log)
@@ -18,7 +17,6 @@
 
 ### About Me
 
-> 삼성 청년 SW·AI 아카데미에서 **프로젝트 수상 3회**를 기록했습니다.  
-> RAG·STT부터 부하 테스트·모니터링까지 구현하며 서비스의 **정확성·성능·운영 품질**을 개선해 왔습니다.
+> 교통, 날씨, 금융 등 다양한 데이터를 분석해왔다
 
 ---
