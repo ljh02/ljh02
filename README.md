@@ -2,7 +2,7 @@
 
 ### Data Analysis · Data Science
 
-**다양한 데이터를 분석하고, 분석 결과를 문제 해결로 연결하는 데이터 분석가**
+**다양한 데이터를 분석하고 문제를 해결하는 데이터 분석가**
 
 [![Experience](https://img.shields.io/badge/Experience-294A70?style=for-the-badge)](#experience)
 [![Awards](https://img.shields.io/badge/Awards-2B6B5D?style=for-the-badge)](#awards)
