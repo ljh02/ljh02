@@ -31,14 +31,14 @@
 
 ## Research
 ### 1. Journal
-- 한국ITS학회 · 고속도로 교통상태별 사고 발생위험 및 사고심각도 영향요인 분석 (2026)
-- 한국안전문화학회 · 공공자전거 연계통행의 경로 선택 기준에 따른 보행 부담 및 이동시간 분석 (2026)
+- 한국ITS학회 - 상·하류 속도 기반 고속도로 교통상태별 사고 발생위험 및 사고심각도 영향요인 분석 (2026)
+- 한국안전문화학회 - 공공자전거 연계통행의 경로 선택 기준에 따른 보행 부담 및 이동시간 분석 (2026)
 
 ### 2. Conference
-- 한국ITS학회 · 다익스트라 알고리즘을 활용한 철도역 주변 상권의 이동수단별 최단 경로 탐색 (2026.11)
-- ITS World Congress 2026 · Understanding Freeway Crash Patterns under Different Traffic Conditions (2026.10)
-- APTE 2026 · The effects of traffic states on crash occurrence along freeways (2026.07)
-- 대한교통학회 · 서울 지하철 2호선 역세권의 공간적 차별성 분석: 토지·부동산 요인을 중심으로 (2026.03)
+- 한국ITS학회 - 다익스트라 알고리즘을 활용한 철도역 주변 상권의 이동수단별 최단 경로 탐색 (2026.11)
+- ITS World Congress 2026 - Understanding Freeway Crash Patterns under Different Traffic Conditions (2026.10)
+- APTE 2026 - The effects of traffic states on crash occurrence along freeways (2026.07)
+- 대한교통학회 - 서울 지하철 2호선 역세권의 공간적 차별성 분석: 토지·부동산 요인을 중심으로 (2026.03)
 
 ## Certifications
 - 빅데이터분석기사 (2026.07)
