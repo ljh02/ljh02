@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-294A70?style=for-the-badge&logo=notion&logoColor=white)](PORTFOLIO_URL)
 [![Resume](https://img.shields.io/badge/Resume-2B6B5D?style=for-the-badge&logo=googledocs&logoColor=white)](RESUME_URL)
-[![Email](https://img.shields.io/badge/Email-574A75?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![Email](https://img.shields.io/badge/Email-574A75?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ljh020709@gmail.com)
 
 </div>
 
