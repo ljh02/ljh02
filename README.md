@@ -4,9 +4,9 @@
 
 **다양한 데이터를 분석하고 문제를 해결하는 데이터 분석가**
 
-[![Experience](https://img.shields.io/badge/Experience-294A70?style=for-the-badge)](#experience)
-[![Awards](https://img.shields.io/badge/Awards-2B6B5D?style=for-the-badge)](#awards)
-[![Research](https://img.shields.io/badge/Research-574A75?style=for-the-badge)](#research)
+[![Portfolio](https://img.shields.io/badge/Portfolio-294A70?style=for-the-badge&logo=notion&logoColor=white)](PORTFOLIO_URL)
+[![Resume](https://img.shields.io/badge/Resume-2B6B5D?style=for-the-badge&logo=googledocs&logoColor=white)](RESUME_URL)
+[![Email](https://img.shields.io/badge/Email-574A75?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
 </div>
 
